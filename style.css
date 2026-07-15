@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#ffe4ef;
+}
+
+header{
+    background:#ff69b4;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+main{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.02);
+}
+
+h2{
+    color:#ff1493;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#ff69b4;
+    color:white;
+    margin-top:30px;
+}
